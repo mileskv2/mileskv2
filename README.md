@@ -24,19 +24,19 @@
 
 <h3>Applied analytics</h3>
 
-<img align="right" src="assets/kyc_passport.jpg" width="190" alt="A synthetic passport from the KYC test set (DocXPand dataset, CC BY-NC-SA 4.0)">
-
-<p>
-  <a href="https://github.com/mileskv2/maples_kyc_poc"><b>KYC onboarding workflow</b></a> ~ Computer vision and VLMs for reading investor IDs and agreements<br>
-  <sub>Capstone project with Maples Group</sub>
-</p>
+<img align="right" src="assets/tow_forecast.png" width="300" alt="Bar chart: the boosted model with a naive correction has the lowest forecast error (MASE 0.70), ahead of yesterday's count (0.93)">
 
 <p>
   <a href="https://github.com/mileskv2/Tow_Risk_Project"><b>Tow-Me-Not!</b></a> ~ Forecasting towing activity across Montréal<br>
   <sub>Team project</sub>
 </p>
 
-<p><sub><sub>Passport: synthetic, from the <a href="https://github.com/QuickSign/docxpand">DocXPand</a> dataset (CC BY-NC-SA 4.0)</sub></sub></p>
+<p>
+  <a href="https://github.com/mileskv2/maples_kyc_poc"><b>KYC onboarding workflow</b></a> ~ Computer vision and VLMs for reading investor IDs and agreements<br>
+  <sub>Capstone project with Maples Group</sub>
+</p>
+
+<br clear="all">
 
 <h3>Computer vision</h3>
 
