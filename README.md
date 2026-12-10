@@ -19,6 +19,17 @@
 
 <br clear="all">
 
+<h3>Computer vision</h3>
+
+<p>
+  <a href="https://github.com/mileskv2/glare-check"><b>Glare check</b></a> ~ Scoring glare in phone photos of framed art<br>
+  <sub>ResNet-50 trained only on synthetic reflections, tested on photos I took and rated by hand</sub>
+</p>
+
+<p>
+  <a href="https://github.com/mileskv2/glare-check"><img src="assets/glare_pipeline.png" width="640" alt="Pipeline: phone photo, frame detector, glass crop, ResNet-50, glare score, keep or retake"></a>
+</p>
+
 <h3>Health</h3>
 
 <p>
@@ -44,17 +55,6 @@
 
 <p>
   <a href="https://github.com/mileskv2/Tow_Risk_Project"><img src="assets/tow_daily.png" width="640" alt="Daily citywide tows in Montréal, 2021 to 2026, on a log scale: usually 10 to 100 a day, with spikes into the thousands each winter"></a>
-</p>
-
-<h3>Computer vision</h3>
-
-<p>
-  <a href="https://github.com/mileskv2/glare-check"><b>Glare check</b></a> ~ Scoring glare in phone photos of framed art<br>
-  <sub>ResNet-50 trained only on synthetic reflections, tested on photos I took and rated by hand</sub>
-</p>
-
-<p>
-  <a href="https://github.com/mileskv2/glare-check"><img src="assets/glare_pipeline.png" width="640" alt="Pipeline: phone photo, frame detector, glass crop, ResNet-50, glare score, keep or retake"></a>
 </p>
 
 <h3>Finance</h3>
