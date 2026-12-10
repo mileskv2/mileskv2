@@ -1,3 +1,5 @@
+<a href="https://www.artic.edu/artworks/8991"><img align="right" src="assets/art_of_the_day.png" width="200" alt="Art of the day: Vasily Kandinsky, Improvisation No. 30 (Cannons), 1913, Art Institute of Chicago"></a>
+
 <p>
   <b>Hi, I'm Miles.</b>
 </p>
@@ -11,6 +13,8 @@
   <a href="https://www.linkedin.com/in/miles-koseleci-vieira">LinkedIn</a> &nbsp;~&nbsp;
   <a href="mailto:mileskv1@gmail.com">mileskv1@gmail.com</a>
 </p>
+
+<br clear="all">
 
 <h3>Health</h3>
 
