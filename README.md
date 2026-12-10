@@ -1,5 +1,3 @@
-<img align="right" src="assets/topster.png" width="220" alt="Some music recs: my Topster of 25 albums">
-
 <p>
   <b>Hi, I'm Miles.</b>
 </p>
@@ -14,11 +12,9 @@
   <a href="mailto:mileskv1@gmail.com">mileskv1@gmail.com</a>
 </p>
 
-<br clear="all">
-
 <h3>Health</h3>
 
-<img align="right" src="assets/qloop_flow.png" width="340" alt="QLoop flow: vitals station and chat feed four AI layers, which flag the nurse and draft a summary for the doctor">
+<img align="right" src="assets/qloop_layers.png" width="210" alt="QLoop's four layers: adapted NEWS2 rules, risk and timing, text analytics, and a drafted visit summary">
 
 <p>
   <b>QLoop</b> ~ Rechecking waiting ER patients so the quiet ones aren't missed<br>
@@ -29,11 +25,11 @@
 
 <h3>Applied analytics</h3>
 
-<img align="right" src="assets/kyc_passport.jpg" width="200" alt="A synthetic passport from the KYC test set (DocXPand dataset, CC BY-NC-SA 4.0)">
+<img align="right" src="assets/kyc_passport.jpg" width="190" alt="A synthetic passport from the KYC test set (DocXPand dataset, CC BY-NC-SA 4.0)">
 
 <p>
   <a href="https://github.com/mileskv2/maples_kyc_poc"><b>KYC onboarding workflow</b></a> ~ Computer vision and VLMs for reading investor IDs and agreements<br>
-  <sub>Capstone project with Maples Group.</sub>
+  <sub>Capstone project with Maples Group</sub>
 </p>
 
 <p>
@@ -41,9 +37,7 @@
   <sub>Team project</sub>
 </p>
 
-
-<br clear="all">
-<sub><sub>Passport image: synthetic, from the <a href="https://github.com/QuickSign/docxpand">DocXPand</a> dataset (CC BY-NC-SA 4.0)</sub></sub>
+<p><sub><sub>Passport: synthetic, from the <a href="https://github.com/QuickSign/docxpand">DocXPand</a> dataset (CC BY-NC-SA 4.0)</sub></sub></p>
 
 <h3>Computer vision</h3>
 
@@ -52,20 +46,22 @@
   <sub>ResNet-50 trained only on synthetic reflections, tested on photos I took and rated by hand</sub>
 </p>
 
-<a href="https://github.com/mileskv2/glare-check"><img src="assets/glare_pipeline.png" width="760" alt="Pipeline: phone photo, frame detector, glass crop, ResNet-50, glare score, keep or retake"></a>
+<a href="https://github.com/mileskv2/glare-check"><img src="assets/glare_pipeline.png" width="600" alt="Pipeline: phone photo, frame detector, glass crop, ResNet-50, glare score, keep or retake"></a>
 
 <h3>Finance</h3>
 
-<img align="right" src="assets/spgi_ratings.png" width="150" alt="Pie chart: S&amp;P Global issues 49.6% of credit ratings outstanding (SEC, Dec 31, 2024)">
+<img align="right" src="assets/spgi_ratings.png" width="115" alt="Pie chart: S&amp;P Global issues 49.6% of credit ratings outstanding (SEC, Dec 31, 2024)">
 
 <p>
   <a href="https://github.com/mileskv2/spgi-investment-pitch-cnid"><b>S&amp;P Global pitch</b></a> ~ A Buy case built with an AI agent workflow<br>
-  <sub>CNID Investment Challenge 2026. Researcher, modeler, checker and challenger agents.<br>Chart: S&amp;P issues about half of all credit ratings outstanding.</sub>
+  <sub>CNID Investment Challenge 2026<br>Researcher, modeler, checker and challenger agents</sub>
 </p>
 
 <br clear="all">
 
 <h3>Reading list</h3>
+
+<img align="right" src="assets/topster.png" width="200" alt="Some music recs: my Topster of 25 albums">
 
 <p>
   <a href="https://en.wikipedia.org/wiki/Klara_and_the_Sun"><i>Klara and the Sun</i></a> ~ Kazuo Ishiguro<br>
@@ -79,3 +75,5 @@
   <a href="https://reboundcapital.substack.com">Rebound Capital</a> ~ deep dives on beaten-down stocks<br>
   <a href="https://theeconomistoffthecharts.substack.com">Off the Charts</a> ~ The Economist's data team
 </p>
+
+<br clear="all">
