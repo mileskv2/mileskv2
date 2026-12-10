@@ -14,14 +14,13 @@
 
 <h3>Health</h3>
 
-<img align="right" src="assets/qloop_layers.png" width="210" alt="QLoop's four layers: adapted NEWS2 rules, risk and timing, text analytics, and a drafted visit summary">
-
 <p>
   <b>QLoop</b> ~ Rechecking waiting ER patients so the quiet ones aren't missed<br>
   <sub>McGill x Waterloo AI Scopathon, team of 5, next round early 2027 ~ <a href="https://canva.link/92qxf83g0qvo0b0">slides</a> ~ <a href="assets/qloop_summary.pdf">summary (PDF)</a></sub>
 </p>
 
-<br clear="all">
+<a href="assets/qloop_summary.pdf"><img src="assets/qloop_flow.png" width="600" alt="QLoop flow: vitals station and chat feed four AI layers, which flag the nurse and draft a summary for the doctor"></a>
+
 
 <h3>Applied analytics</h3>
 
