@@ -1,4 +1,7 @@
-<a href="https://www.artic.edu/artworks/8991"><img align="right" src="assets/art_of_the_day.png" width="200" alt="Art of the day: Vasily Kandinsky, Improvisation No. 30 (Cannons), 1913, Art Institute of Chicago"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/art_of_the_day_dark.png">
+  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Vasily Kandinsky, Improvisation No. 30 (Cannons), 1913, Art Institute of Chicago">
+</picture>
 
 <p>
   <b>Hi, I'm Miles.</b>
@@ -23,12 +26,16 @@
   <sub>McGill x Waterloo AI Scopathon, team of 5, next round early 2027 ~ <a href="https://canva.link/92qxf83g0qvo0b0">slides</a> ~ <a href="assets/qloop_summary.pdf">summary (PDF)</a></sub>
 </p>
 
-<a href="assets/qloop_summary.pdf"><img src="assets/qloop_flow.png" width="600" alt="QLoop flow: vitals station and chat feed four AI layers, which flag the nurse and draft a summary for the doctor"></a>
-
+<p>
+  <a href="assets/qloop_summary.pdf"><img src="assets/qloop_flow.png" width="640" alt="QLoop flow: vitals station and chat feed four AI layers, which flag the nurse and draft a summary for the doctor"></a>
+</p>
 
 <h3>Applied analytics</h3>
 
-<img align="right" src="assets/tow_forecast.png" width="300" alt="Bar chart: the boosted model with a naive correction has the lowest forecast error (MASE 0.70), ahead of yesterday's count (0.93)">
+<p>
+  <a href="https://github.com/mileskv2/maples_kyc_poc"><b>KYC onboarding workflow</b></a> ~ Computer vision and VLMs for reading investor IDs and agreements<br>
+  <sub>Capstone project with Maples Group</sub>
+</p>
 
 <p>
   <a href="https://github.com/mileskv2/Tow_Risk_Project"><b>Tow-Me-Not!</b></a> ~ Forecasting towing activity across Montréal<br>
@@ -36,11 +43,8 @@
 </p>
 
 <p>
-  <a href="https://github.com/mileskv2/maples_kyc_poc"><b>KYC onboarding workflow</b></a> ~ Computer vision and VLMs for reading investor IDs and agreements<br>
-  <sub>Capstone project with Maples Group</sub>
+  <a href="https://github.com/mileskv2/Tow_Risk_Project"><img src="assets/tow_daily.png" width="640" alt="Daily citywide tows in Montréal, 2021 to 2026, on a log scale: usually 10 to 100 a day, with spikes into the thousands each winter"></a>
 </p>
-
-<br clear="all">
 
 <h3>Computer vision</h3>
 
@@ -49,22 +53,27 @@
   <sub>ResNet-50 trained only on synthetic reflections, tested on photos I took and rated by hand</sub>
 </p>
 
-<a href="https://github.com/mileskv2/glare-check"><img src="assets/glare_pipeline.png" width="600" alt="Pipeline: phone photo, frame detector, glass crop, ResNet-50, glare score, keep or retake"></a>
+<p>
+  <a href="https://github.com/mileskv2/glare-check"><img src="assets/glare_pipeline.png" width="640" alt="Pipeline: phone photo, frame detector, glass crop, ResNet-50, glare score, keep or retake"></a>
+</p>
 
 <h3>Finance</h3>
 
-<img align="right" src="assets/spgi_ratings.png" width="115" alt="Pie chart: S&amp;P Global issues 49.6% of credit ratings outstanding (SEC, Dec 31, 2024)">
-
 <p>
   <a href="https://github.com/mileskv2/spgi-investment-pitch-cnid"><b>S&amp;P Global pitch</b></a> ~ A Buy case built with an AI agent workflow<br>
-  <sub>CNID Investment Challenge 2026<br>Researcher, modeler, checker and challenger agents</sub>
+  <sub>CNID Investment Challenge 2026 ~ researcher, modeler, checker and challenger agents</sub>
 </p>
 
-<br clear="all">
+<p>
+  <a href="https://github.com/mileskv2/spgi-investment-pitch-cnid"><img src="assets/spgi_debt.png" width="640" alt="Bar charts: bonds maturing by year peak at $1.37T in 2029, and six AI spenders issued $302B of bonds in 2026 so far"></a>
+</p>
 
 <h3>Reading list</h3>
 
-<img align="right" src="assets/topster.png" width="200" alt="Some music recs: my Topster of 25 albums">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/topster_dark.png">
+  <img align="right" src="assets/topster_light.png" width="200" alt="Some music recs: my Topster of 25 albums">
+</picture>
 
 <p>
   <a href="https://en.wikipedia.org/wiki/Klara_and_the_Sun"><i>Klara and the Sun</i></a> ~ Kazuo Ishiguro<br>
