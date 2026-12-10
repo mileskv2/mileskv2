@@ -9,7 +9,7 @@
 
 <p>
   I studied cognitive science, did research in computational psychiatry, and now I'm doing a Master's in Analytics at McGill Desautels. I'm always curious about how people interact with tech (especially wearables and health tracking). Lately this has me doing product design work and building AI tools.<br><br>
-  Happy to chat tech, cog sci (or jazz).
+  Happy to chat tech, cog sci (or jazz).<br>
   Below are some recent projects + a recent reading list. 
 </p>
 
