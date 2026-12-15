@@ -12,6 +12,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: art-of-the-day
+  cancel-in-progress: false
+
 jobs:
   rotate:
     runs-on: macos-latest
@@ -25,4 +29,5 @@ jobs:
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
           git add assets/art_of_the_day_*.png README.md art/img
           git diff --cached --quiet || git commit -m "Art of the day: $(date -u +%F)"
+          git pull --rebase
           git push
