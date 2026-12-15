@@ -70,7 +70,7 @@ def render(art):
 
 def update_readme(art):
     p = ROOT / "README.md"
-    alt = f"Art of the day: {art['artist']}, {art['title']}, {art['year']}, {art['museum']}".replace('"', "'")
+    alt = f"Art of the day: {art['artist']}, {art['title']}, {art['year']}, {art['museum']}".replace("&", "&amp;").replace('"', "&quot;")
     s = re.sub(r'alt="Art of the day:[^"]*"', f'alt="{alt}"', p.read_text())
     p.write_text(s)
 
