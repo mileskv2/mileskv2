@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/art_of_the_day_dark.png">
-  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Ozias Leduc, Boy with Bread, 1892, Wikimedia Commons">
+  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Tiffany Glass & Decorating Company, Hinds House Window, c. 1900, Cleveland Museum of Art">
 </picture>
 
 <p>

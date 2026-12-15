@@ -23,10 +23,23 @@ def pick(bank, day):
 
 
 def fetch(url):
-    cmd = ["curl", "-sfL", "--retry", "3", "-A", "profile-art-of-the-day/1.0 (github.com/mileskv2)", url]
+    url = url.replace("/880px-", "/960px-")   # Wikimedia only serves its standard thumbnail widths to bots
+    cmd = ["curl", "-sfL", "--retry", "3", "--retry-delay", "5", "-A", "profile-art-of-the-day/1.0 (github.com/mileskv2)", url]
     if "artic.edu" in url:
         cmd[4:4] = ["-H", "AIC-User-Agent: profile-art-of-the-day"]
     return Image.open(io.BytesIO(subprocess.run(cmd, check=True, capture_output=True).stdout))
+
+
+def source(art):
+    """The artwork's image, from the copy kept in art/img, or downloaded once and kept there."""
+    p = ROOT / "art/img" / f"{art['id']}.jpg"
+    if p.exists():
+        return Image.open(p)
+    img = fetch(art["img"]).convert("RGB")
+    img.thumbnail((880, 1040), Image.LANCZOS)
+    p.parent.mkdir(exist_ok=True)
+    img.save(p, quality=88, optimize=True)
+    return img
 
 
 def caption_lines(art, font, draw):
@@ -40,7 +53,7 @@ def caption_lines(art, font, draw):
 
 
 def render(art):
-    img = fetch(art["img"]).convert("RGBA")
+    img = source(art).convert("RGBA")
     img.thumbnail((W, MAX_H), Image.LANCZOS)
     font = ImageFont.truetype(FONT, 24)
     lines = caption_lines(art, font, ImageDraw.Draw(img))
@@ -67,7 +80,14 @@ if __name__ == "__main__":
     day = (datetime.date.today() - datetime.date(2026, 1, 1)).days
     if len(sys.argv) > 1:
         day = int(sys.argv[1])
-    art = pick(bank, day)
+    for tries in range(5):   # if an image can't be fetched today, show the next one instead
+        art = pick(bank, day + tries)
+        try:
+            render(art)
+            break
+        except Exception as e:
+            print("Skipping", art["id"], "-", e)
+    else:
+        sys.exit("No artwork could be fetched today; keeping yesterday's.")
     print("Today:", art["artist"], "-", art["title"])
-    render(art)
     update_readme(art)
