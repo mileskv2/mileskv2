@@ -9,6 +9,7 @@
 
 <p>
   I studied cognitive science, did research in computational psychiatry, and now I'm doing a Master's in Analytics at McGill Desautels. I'm always curious about how people interact with tech (especially wearables and health tracking). Lately this has me doing product design work and building AI tools.<br><br>
+  Next, I'd like to work in applied AI, building tools and products at the interface of humans and technology. I'm especially drawn to neurotech, health tech and human-computer interaction. I'm looking for a summer 2027 internship.<br><br>
   Happy to chat.<br>
   Below are some recent projects + a recent reading list. 
 </p>
