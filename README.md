@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/art_of_the_day_dark.png">
-  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Jean-Siméon Chardin, Kitchen Utensils with Leeks, Fish, and Eggs, 1734, Cleveland Museum of Art">
+  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Lyubov Popova, Painterly Architectonic, 1916, Wikimedia Commons">
 </picture>
 
 <p>
