@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/art_of_the_day_dark.png">
-  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Lyubov Popova, Painterly Architectonic, 1916, Wikimedia Commons">
+  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Vasily Kandinsky, Composition IV, 1911, Wikimedia Commons">
 </picture>
 
 <p>
