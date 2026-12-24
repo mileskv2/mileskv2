@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/art_of_the_day_dark.png">
-  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Turkey, Iznik, Ottoman period (1299–1922), Tile Spandrel with Floral Sprays, 1570, Cleveland Museum of Art">
+  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Yi Ha-eung, Orchids and Rocks, 1897, Cleveland Museum of Art">
 </picture>
 
 <p>
