@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/art_of_the_day_dark.png">
-  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Vasily Kandinsky, Composition VIII, 1923, Wikimedia Commons">
+  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Tom Thomson, Autumn Foliage, 1916, Wikimedia Commons">
 </picture>
 
 <p>
