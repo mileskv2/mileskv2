@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/art_of_the_day_dark.png">
-  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Tom Thomson, The West Wind, 1917, Wikimedia Commons">
+  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Marsden Hartley, Provincetown, 1916, Art Institute of Chicago">
 </picture>
 
 <p>
