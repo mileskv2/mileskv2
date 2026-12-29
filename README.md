@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/art_of_the_day_dark.png">
-  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Marsden Hartley, Provincetown, 1916, Art Institute of Chicago">
+  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Piet Mondrian, Composition, 1929, Wikimedia Commons">
 </picture>
 
 <p>
