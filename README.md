@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/art_of_the_day_dark.png">
-  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Wari artist, Tunic, 650–1000 CE, The Met">
+  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: George Inness, The Home of the Heron, 1893, Art Institute of Chicago">
 </picture>
 
 <p>
