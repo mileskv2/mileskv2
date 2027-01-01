@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/art_of_the_day_dark.png">
-  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: George Inness, The Home of the Heron, 1893, Art Institute of Chicago">
+  <img align="right" src="assets/art_of_the_day_light.png" width="220" alt="Art of the day: Franklin Carmichael, Autumn Foliage against Grey Rock, 1920, Wikimedia Commons">
 </picture>
 
 <p>
